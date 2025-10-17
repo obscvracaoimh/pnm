@@ -1,0 +1,11 @@
+{{ define "main" }}
+<h2>{{ .Title }}</h2>
+<!--<p>{{ .PublishDate.Format "January 2, 2006" }}</p>-->
+{{ if .Params.Tags }}
+  Tags: {{ partial "tags.html" . -}}
+{{ end }}
+<div>{{ .Content }}</div>
+{{ end }}
+
+
+

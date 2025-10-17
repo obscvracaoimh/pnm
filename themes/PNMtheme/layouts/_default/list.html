@@ -1,0 +1,7 @@
+{{ define "main" }}
+<ul>
+{{ range .Pages.ByPublishDate.Reverse }}
+    {{- partial "listItem.html" . -}}
+{{ end }}
+</ul>
+{{ end }}

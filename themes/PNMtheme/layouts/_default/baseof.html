@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  {{- partial "head.html" . -}}
+  {{ if eq .Section "OBSCVRA" }}
+    <link rel="stylesheet" type="text/css" href="{{ absURL `styles/OBSCVRA.css` }}">
+  {{ end }}
+    {{ if eq .Section "PLANSNEVERMAPPED" }}
+    <link rel="stylesheet" type="text/css" href="{{ absURL `styles/styles.css` }}">
+  {{ end }}
+  <body>
+    {{- partial "header.html" . -}}
+    <div id="content">
+    {{- block "main" . }}{{- end }}
+    </div>
+    <!--{{- partial "footer.html" . -}}-->
+  </body>
+</html>

@@ -1,0 +1,104 @@
+/*-- Typography --*/
+@font-face {
+  font-family: "Berkeley";
+  src: url("../fonts/BerkeleyMono-Regular.ttf");
+  }
+
+@font-face {
+  font-family: "Jetbrains";
+  src: url("../fonts/JetBrains_Mono/JetBrainsMono-VariableFont_wght.ttf");
+  }
+* {
+  font-family: Jetbrains;
+}
+
+
+p,a,h1,h2,h3,li {
+    font-size: 0.75rem;
+    color: #000;
+    font-weight: 200;
+}
+
+body,html {
+    background-color: #fff;
+}
+
+nav {
+    padding: 0.5rem 1.5rem 0.5rem 1.5rem;
+    display: flex;
+    vertical-align: middle;
+    align-items: center;
+    justify-content: right;
+    gap: 16px;
+}
+
+a {
+text-decoration: none;
+text-transform: uppercase;
+&:link,
+&:visited,
+&:hover{
+    text-decoration: none;
+}
+}
+
+#content {
+    padding: 0 3em;
+}
+
+iframe, object, canvas {
+    padding: 0;
+    margin: 0;
+    border: none;
+    display: block;
+    border-radius: 8px;
+}
+
+/* Base units */
+$base-unit: 0.25rem;
+$border-thick:  0.09375rem;
+
+#logo {
+    display: flex;
+    width: fit-content;
+    margin-left: 1px;
+    position: fixed;
+    top: 1px;
+    height: 100vh;
+    background-color: #000;
+}
+
+#logo a {
+    display: block;
+}
+
+.charWrap {
+    display: flex;
+    width: fit-content;
+    border: solid $border-thick #000;
+    border-top: 0;
+    border-right: 0;
+}
+
+.charBox {
+    width: $base-unit;
+    height: $base-unit;
+    box-sizing: border-box;
+    background-color: #fff;
+}
+
+.bt {
+    border-top: solid $border-thick #000;
+}
+
+.br {
+    border-right: solid $border-thick #000;
+}
+
+.bb {
+    border-bottom: solid $border-thick #000;
+}
+
+.bl {
+    border-left: solid $border-thick #000;
+}

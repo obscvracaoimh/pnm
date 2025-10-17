@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Turd on PLANS NEVER MAPPED</title>
+    <link>http://localhost:1313/tags/turd/</link>
+    <description>Recent content in Turd on PLANS NEVER MAPPED</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 09 Oct 2025 14:47:07 +0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/turd/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Third</title>
+      <link>http://localhost:1313/posts/third/</link>
+      <pubDate>Thu, 09 Oct 2025 14:47:07 +0200</pubDate>
+      <guid>http://localhost:1313/posts/third/</guid>
+      <description>this is a summary</description>
+    </item>
+  </channel>
+</rss>

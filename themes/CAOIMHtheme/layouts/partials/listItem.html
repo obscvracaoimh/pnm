@@ -1,0 +1,19 @@
+<li>
+  <h3>
+    <a href="{{ .RelPermalink }}">
+      {{ .Title }}
+    </a>
+  </h3>
+    {{ if and (ne .Kind "taxonomy") (ne .Kind "term") }}
+    <p>Published: {{ .PublishDate }}</p>
+    {{ end }}
+
+    {{ if .Params.Tags }}
+    <p>Tags: {{ partial "tags.html" . -}}</p>
+    {{ end }}
+
+    {{ if .Summary }}
+    <p>Summary: {{ .Summary }}</p>
+    {{ end }}
+
+</li>

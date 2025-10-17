@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Docs on PLANS NEVER MAPPED</title>
+    <link>http://localhost:1313/docs/</link>
+    <description>Recent content in Docs on PLANS NEVER MAPPED</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 10 Oct 2025 10:42:40 +0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/docs/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PLANSNEVERMAPPED</title>
+      <link>http://localhost:1313/docs/plansnevermapped/</link>
+      <pubDate>Fri, 10 Oct 2025 10:42:40 +0200</pubDate>
+      <guid>http://localhost:1313/docs/plansnevermapped/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Index of PNM&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OBSCVRA</title>
+      <link>http://localhost:1313/docs/obscvra/</link>
+      <pubDate>Fri, 10 Oct 2025 10:42:08 +0200</pubDate>
+      <guid>http://localhost:1313/docs/obscvra/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;This is the index of OVSCVRA&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

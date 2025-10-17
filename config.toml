@@ -1,0 +1,5 @@
+baseURL = 'https://caoimh.com/'
+languageCode = 'en-us'
+title = 'PLANS NEVER MAPPED'
+theme = 'CAOIMHtheme'
+markup.goldmark.renderer.unsafe = 'true'
