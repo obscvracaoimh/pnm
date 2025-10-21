@@ -2,6 +2,7 @@
   Automatically load a stylesheet based on the current section or subsection.
   Looks for files under static/styles/<section>.css inside your theme.
 */}}
+
 {{ $section := "" }}
 {{ if .CurrentSection }}
   {{ $section = .CurrentSection.Title | urlize }}
