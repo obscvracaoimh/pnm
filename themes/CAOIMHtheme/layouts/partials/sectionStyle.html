@@ -1,30 +1,45 @@
-{{/* 
-  Automatically load a stylesheet based on the current section or subsection.
-  Looks for files under static/styles/<section>.css inside your theme.
-*/}}
+{{/* themes/CAOIMHtheme/layouts/partials/section-style.html */}}
 
-{{ $section := "" }}
-{{ if .CurrentSection }}
-  {{ $section = .CurrentSection.Title | urlize }}
-{{ else if .IsSection }}
-  {{ $section = .Title | urlize }}
-{{ else if .Parent }}
-  {{ $section = .Parent.Title | urlize }}
-{{ end }}
+{{/* Guard: some pages (home, lists) don't have .File */}}
+{{ $dir := "" }}
 
-{{ if $section }}
-  {{ $stylePath := printf "styles/%s.css" $section }}
-
-  {{/* First, try subsection file (e.g. styles/obscvra.css) */}}
-  {{ if fileExists (printf "themes/myTheme/static/%s" $stylePath) }}
-    <link rel="stylesheet" href="{{ $stylePath | absURL }}">
-  {{ else }}
-    {{/* Fallback: try parent section */}}
-    {{ with .CurrentSection.Parent }}
-      {{ $parentPath := printf "styles/%s.css" (.Title | urlize) }}
-      {{ if fileExists (printf "themes/myTheme/static/%s" $parentPath) }}
-        <link rel="stylesheet" href="{{ $parentPath | absURL }}">
-      {{ end }}
-    {{ end }}
+{{ if .File }}
+  {{ $dir = .File.Dir }}
+{{ else if .CurrentSection }}
+  {{ with .CurrentSection.File }}
+    {{ $dir = .Dir }}
   {{ end }}
 {{ end }}
+
+{{ $dir = strings.TrimRight "/" ($dir | default "") }}
+
+{{ $segments := split $dir "/" }}
+{{ $last := "" }}
+{{ $parent := "" }}
+
+{{ if gt (len $segments) 0 }}
+  {{ $last = index $segments (sub (len $segments) 1) }}
+{{ end }}
+{{ if gt (len $segments) 1 }}
+  {{ $parent = index $segments (sub (len $segments) 2) }}
+{{ end }}
+
+{{ $stylePath := printf "styles/%s.css" ($last | lower) }}
+{{ $themeFile := printf "themes/CAOIMHtheme/static/%s" $stylePath }}
+
+{{ $parentStylePath := printf "styles/%s.css" ($parent | lower) }}
+{{ $parentThemeFile := printf "themes/CAOIMHtheme/static/%s" $parentStylePath }}
+
+<!-- DEBUG: dir={{ $dir }}, section={{ $last }}, parent={{ $parent }} -->
+
+{{ if fileExists $themeFile }}
+  <!-- section-style partial active: {{ $last }} -->
+  <link rel="stylesheet" type="text/css" href="{{ $stylePath | relURL }}">
+{{ else if and $parent (fileExists $parentThemeFile) }}
+  <!-- section-style partial fallback: {{ $parent }} -->
+  <link rel="stylesheet" type="text/css" href="{{ $parentStylePath | relURL }}">
+{{ end }}
+
+
+        
+

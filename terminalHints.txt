@@ -1,1 +1,14 @@
 hugo server -DF --noHTTPCache
+
+To update public:
+hugo --cleanDestinationDir --ignoreCache 
+or
+hugo
+
+@@@@@@@@@@@@@@@@@@@@@@@@@@
+
+Cyberduck:
+FTP Username: caoimhco
+FTP server: ftp.caoimh.com
+
+pw is just MF
