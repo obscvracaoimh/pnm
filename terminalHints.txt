@@ -21,3 +21,18 @@ FTP Username: caoimhco
 FTP server: ftp.caoimh.com
 
 pw is just MF
+
+
+/*--------------------------*/
+/* STASIS
+/*--------------------------*/
+## removed from list.html:
+
+{{ define "main" }}
+<ul>
+{{ range .Pages.ByPublishDate.Reverse }}
+{{ .Title }}
+    {{- partial "listItem.html" . -}}
+{{ end }}
+</ul>
+{{ end }}
