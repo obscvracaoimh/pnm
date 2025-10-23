@@ -1,5 +1,5 @@
 /*--------------------------*/
-TERMINAL
+/* TERMINAL
 /*--------------------------*/
 ## Go to PNM:
 cd /opt/homebrew/var/www/PLANSNEVERMAPPED 
@@ -15,7 +15,7 @@ hugo
 
 
 /*--------------------------*/
-CYBERDUCK:
+/* CYBERDUCK
 /*--------------------------*/
 FTP Username: caoimhco
 FTP server: ftp.caoimh.com
