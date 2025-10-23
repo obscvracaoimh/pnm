@@ -2,11 +2,32 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Posts on PLANS NEVER MAPPED</title>
-    <link>https://caoimh.com/posts/</link>
+    <link>http://localhost:1313/posts/</link>
     <description>Recent content in Posts on PLANS NEVER MAPPED</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate></lastBuildDate>
-    <atom:link href="https://caoimh.com/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 09 Oct 2025 14:47:07 +0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Second</title>
+      <link>http://localhost:1313/posts/second/</link>
+      <pubDate>Thu, 09 Oct 2025 14:47:07 +0200</pubDate>
+      <guid>http://localhost:1313/posts/second/</guid>
+      <description>this is a summary</description>
+    </item>
+    <item>
+      <title>Third</title>
+      <link>http://localhost:1313/posts/third/</link>
+      <pubDate>Thu, 09 Oct 2025 14:47:07 +0200</pubDate>
+      <guid>http://localhost:1313/posts/third/</guid>
+      <description>this is a summary</description>
+    </item>
+    <item>
+      <title>First</title>
+      <link>http://localhost:1313/posts/first/</link>
+      <pubDate>Thu, 09 Oct 2025 14:08:57 +0200</pubDate>
+      <guid>http://localhost:1313/posts/first/</guid>
+      <description></description>
+    </item>
   </channel>
 </rss>

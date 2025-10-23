@@ -2,11 +2,25 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Pages on PLANS NEVER MAPPED</title>
-    <link>https://caoimh.com/pages/</link>
+    <link>http://localhost:1313/pages/</link>
     <description>Recent content in Pages on PLANS NEVER MAPPED</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate></lastBuildDate>
-    <atom:link href="https://caoimh.com/pages/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 14 Oct 2025 10:22:25 +0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/pages/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About</title>
+      <link>http://localhost:1313/pages/about/</link>
+      <pubDate>Tue, 14 Oct 2025 10:22:25 +0200</pubDate>
+      <guid>http://localhost:1313/pages/about/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Hugo</title>
+      <link>http://localhost:1313/pages/p5/</link>
+      <pubDate>Fri, 10 Oct 2025 08:58:25 +0200</pubDate>
+      <guid>http://localhost:1313/pages/p5/</guid>
+      <description>&lt;ul&gt;&#xA;&lt;li&gt;Hugo learnings&lt;/li&gt;&#xA;&lt;li&gt;In terminal -&amp;gt; create the .md file (hugo new &amp;hellip;)&lt;/li&gt;&#xA;&lt;li&gt;Run &lt;em&gt;hugo server &amp;ndash;DF &amp;ndash;noHTTPCache&lt;/em&gt; to view in localhost&lt;/li&gt;&#xA;&lt;li&gt;Run &lt;em&gt;hugo -DF&lt;/em&gt; to publish with the correct BaseURL&lt;/li&gt;&#xA;&lt;li&gt;Cyberduck that shit&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;In themes &amp;gt; static I will place the fonts for this theme (BERKELEY)&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>

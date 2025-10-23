@@ -2,11 +2,60 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>PLANS NEVER MAPPED</title>
-    <link>https://caoimh.com/</link>
+    <link>http://localhost:1313/</link>
     <description>Recent content on PLANS NEVER MAPPED</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate></lastBuildDate>
-    <atom:link href="https://caoimh.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 14 Oct 2025 10:22:25 +0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About</title>
+      <link>http://localhost:1313/pages/about/</link>
+      <pubDate>Tue, 14 Oct 2025 10:22:25 +0200</pubDate>
+      <guid>http://localhost:1313/pages/about/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>PLANSNEVERMAPPED</title>
+      <link>http://localhost:1313/docs/plansnevermapped/</link>
+      <pubDate>Fri, 10 Oct 2025 10:42:40 +0200</pubDate>
+      <guid>http://localhost:1313/docs/plansnevermapped/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Index of PNM&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OBSCVRA</title>
+      <link>http://localhost:1313/docs/obscvra/</link>
+      <pubDate>Fri, 10 Oct 2025 10:42:08 +0200</pubDate>
+      <guid>http://localhost:1313/docs/obscvra/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;This is the index of OVSCVRA&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hugo</title>
+      <link>http://localhost:1313/pages/p5/</link>
+      <pubDate>Fri, 10 Oct 2025 08:58:25 +0200</pubDate>
+      <guid>http://localhost:1313/pages/p5/</guid>
+      <description>&lt;ul&gt;&#xA;&lt;li&gt;Hugo learnings&lt;/li&gt;&#xA;&lt;li&gt;In terminal -&amp;gt; create the .md file (hugo new &amp;hellip;)&lt;/li&gt;&#xA;&lt;li&gt;Run &lt;em&gt;hugo server &amp;ndash;DF &amp;ndash;noHTTPCache&lt;/em&gt; to view in localhost&lt;/li&gt;&#xA;&lt;li&gt;Run &lt;em&gt;hugo -DF&lt;/em&gt; to publish with the correct BaseURL&lt;/li&gt;&#xA;&lt;li&gt;Cyberduck that shit&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;In themes &amp;gt; static I will place the fonts for this theme (BERKELEY)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Second</title>
+      <link>http://localhost:1313/posts/second/</link>
+      <pubDate>Thu, 09 Oct 2025 14:47:07 +0200</pubDate>
+      <guid>http://localhost:1313/posts/second/</guid>
+      <description>this is a summary</description>
+    </item>
+    <item>
+      <title>Third</title>
+      <link>http://localhost:1313/posts/third/</link>
+      <pubDate>Thu, 09 Oct 2025 14:47:07 +0200</pubDate>
+      <guid>http://localhost:1313/posts/third/</guid>
+      <description>this is a summary</description>
+    </item>
+    <item>
+      <title>First</title>
+      <link>http://localhost:1313/posts/first/</link>
+      <pubDate>Thu, 09 Oct 2025 14:08:57 +0200</pubDate>
+      <guid>http://localhost:1313/posts/first/</guid>
+      <description></description>
+    </item>
   </channel>
 </rss>
