@@ -2,23 +2,73 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://caoimh.com/pages/</loc>
-    <lastmod>2025-10-24T15:31:44+02:00</lastmod>
-  </url><url>
-    <loc>https://caoimh.com/</loc>
-    <lastmod>2025-10-24T15:31:44+02:00</lastmod>
-  </url><url>
     <loc>https://caoimh.com/pages/about/</loc>
-    <lastmod>2025-10-22T00:00:00+00:00</lastmod>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://caoimh.com/posts/</loc>
-    <lastmod>2025-10-14T10:22:25+02:00</lastmod>
+    <loc>https://caoimh.com/docs/obscvra/aboutobscvra/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://caoimh.com/docs/</loc>
-    <lastmod>2025-10-10T10:42:40+02:00</lastmod>
+    <loc>https://caoimh.com/docs/plansnevermapped/aboutpnm/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://caoimh.com/categories/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/docs/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/tags/example/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/tags/first/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/pages/hello/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/docs/obscvra/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/pages/p5/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/pages/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/docs/plansnevermapped/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/posts/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/categories/posts/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://caoimh.com/tags/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/pages/test/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/pages/test2/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/pages/test3/</loc>
+    <lastmod>2025-10-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/pages/test4/</loc>
+    <lastmod>2025-10-24T15:31:44+02:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/posts/first/</loc>
+    <lastmod>2025-10-14T10:22:25+02:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/posts/second/</loc>
+    <lastmod>2025-10-14T10:22:25+02:00</lastmod>
+  </url><url>
+    <loc>https://caoimh.com/posts/third/</loc>
+    <lastmod>2025-10-14T10:22:25+02:00</lastmod>
   </url>
 </urlset>

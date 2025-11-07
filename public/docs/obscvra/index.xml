@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>OBSCVRA on PLANS NEVER MAPPED</title>
+    <link>https://caoimh.com/docs/obscvra/</link>
+    <description>Recent content in OBSCVRA on PLANS NEVER MAPPED</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 26 Oct 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://caoimh.com/docs/obscvra/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About obscvra</title>
+      <link>https://caoimh.com/docs/obscvra/aboutobscvra/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/docs/obscvra/aboutobscvra/</guid>
+      <description>&lt;h4 id=&#34;process-for-multi-state-drawing&#34;&gt;Process for multi-state drawing.&lt;/h4&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Pen and ink on paper&lt;/li&gt;&#xA;&lt;li&gt;Scan image&lt;/li&gt;&#xA;&lt;li&gt;Import to P5.js to add structure&lt;/li&gt;&#xA;&lt;li&gt;Save as vector/png&lt;/li&gt;&#xA;&lt;li&gt;Print onto acetate&lt;/li&gt;&#xA;&lt;li&gt;Create silk screen mask&lt;/li&gt;&#xA;&lt;li&gt;Print onto paper&lt;/li&gt;&#xA;&lt;li&gt;Repeat&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+    </item>
+  </channel>
+</rss>

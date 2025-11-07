@@ -1,45 +1,34 @@
 {{/* themes/CAOIMHtheme/layouts/partials/section-style.html */}}
 
-{{/* Guard: some pages (home, lists) don't have .File */}}
-{{ $dir := "" }}
+{{ $current := . }}
+{{ $section := "" }}
+{{ $parent := "" }}
 
-{{ if .File }}
-  {{ $dir = .File.Dir }}
-{{ else if .CurrentSection }}
-  {{ with .CurrentSection.File }}
-    {{ $dir = .Dir }}
+{{ if $current.IsSection }}
+  {{ $section = $current.Title | urlize }}
+  {{ with $current.Parent }}
+    {{ $parent = .Title | urlize }}
+  {{ end }}
+{{ else }}
+  {{ with $current.CurrentSection }}
+    {{ $section = .Title | urlize }}
+    {{ with .Parent }}
+      {{ $parent = .Title | urlize }}
+    {{ end }}
   {{ end }}
 {{ end }}
 
-{{ $dir = strings.TrimRight "/" ($dir | default "") }}
-
-{{ $segments := split $dir "/" }}
-{{ $last := "" }}
-{{ $parent := "" }}
-
-{{ if gt (len $segments) 0 }}
-  {{ $last = index $segments (sub (len $segments) 1) }}
-{{ end }}
-{{ if gt (len $segments) 1 }}
-  {{ $parent = index $segments (sub (len $segments) 2) }}
-{{ end }}
-
-{{ $stylePath := printf "styles/%s.css" ($last | lower) }}
-{{ $themeFile := printf "themes/CAOIMHtheme/static/%s" $stylePath }}
-
+{{ $stylePath := printf "styles/%s.css" ($section | lower) }}
 {{ $parentStylePath := printf "styles/%s.css" ($parent | lower) }}
+
+{{ $themeFile := printf "themes/CAOIMHtheme/static/%s" $stylePath }}
 {{ $parentThemeFile := printf "themes/CAOIMHtheme/static/%s" $parentStylePath }}
 
-<!-- DEBUG: dir={{ $dir }}, section={{ $last }}, parent={{ $parent }} -->
-
 {{ if fileExists $themeFile }}
-  <!-- section-style partial active: {{ $last }} -->
+  <!-- section-style active: {{ $section }} -->
   <link rel="stylesheet" type="text/css" href="{{ $stylePath | relURL }}">
 {{ else if and $parent (fileExists $parentThemeFile) }}
-  <!-- section-style partial fallback: {{ $parent }} -->
+  <!-- section-style fallback: {{ $parent }} -->
   <link rel="stylesheet" type="text/css" href="{{ $parentStylePath | relURL }}">
 {{ end }}
-
-
-        
-
+<!-- DEBUG: section={{ $section }}, parent={{ $parent }}, page={{ .Title }} -->

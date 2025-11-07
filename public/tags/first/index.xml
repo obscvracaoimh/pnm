@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>First on PLANS NEVER MAPPED</title>
+    <link>https://caoimh.com/tags/first/</link>
+    <description>Recent content in First on PLANS NEVER MAPPED</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 26 Oct 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://caoimh.com/tags/first/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About</title>
+      <link>https://caoimh.com/pages/about/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/pages/about/</guid>
+      <description>&lt;p&gt;This is the body of your first post.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>About PNM</title>
+      <link>https://caoimh.com/docs/plansnevermapped/aboutpnm/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/docs/plansnevermapped/aboutpnm/</guid>
+      <description>&lt;p&gt;This is about pnm&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Documentation</title>
+      <link>https://caoimh.com/docs/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/docs/</guid>
+      <description>&lt;p&gt;adsdasdasdasd&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hellow</title>
+      <link>https://caoimh.com/pages/hello/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/pages/hello/</guid>
+      <description>&lt;p&gt;This is the body of your first post.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OBSCVRA</title>
+      <link>https://caoimh.com/docs/obscvra/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/docs/obscvra/</guid>
+      <description>&lt;p&gt;OBSCVRA posts:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>p5</title>
+      <link>https://caoimh.com/pages/p5/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/pages/p5/</guid>
+      <description>&lt;p&gt;This is the body of your first post.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Hugo learnings&lt;/li&gt;&#xA;&lt;li&gt;In terminal -&amp;gt; create the .md file (hugo new &amp;hellip;)&lt;/li&gt;&#xA;&lt;li&gt;Run &lt;em&gt;hugo server &amp;ndash;DF &amp;ndash;noHTTPCache&lt;/em&gt; to view in localhost&lt;/li&gt;&#xA;&lt;li&gt;Run &lt;em&gt;hugo -DF&lt;/em&gt; to publish with the correct BaseURL&lt;/li&gt;&#xA;&lt;li&gt;Cyberduck that shit&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;In themes &amp;gt; static I will place the fonts for this theme (BERKELEY)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pages</title>
+      <link>https://caoimh.com/pages/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/pages/</guid>
+      <description>&lt;p&gt;This is the body of your first post.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Plansnevermapped</title>
+      <link>https://caoimh.com/docs/plansnevermapped/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/docs/plansnevermapped/</guid>
+      <description>&lt;p&gt;This is the body of your first post.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>posts</title>
+      <link>https://caoimh.com/posts/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/posts/</guid>
+      <description>&lt;p&gt;This is the body of your first post.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>test1</title>
+      <link>https://caoimh.com/pages/test/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/pages/test/</guid>
+      <description>&lt;p&gt;This is the body of your first post.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>test2</title>
+      <link>https://caoimh.com/pages/test2/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/pages/test2/</guid>
+      <description>&lt;p&gt;This is the body of your first post.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>test3</title>
+      <link>https://caoimh.com/pages/test3/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/pages/test3/</guid>
+      <description>&lt;p&gt;This is the body of your first post.&lt;/p&gt;&#xA;&lt;p&gt;Hello&lt;/p&gt;&#xA;&lt;p&gt;This is your master&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

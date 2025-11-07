@@ -13,6 +13,9 @@ hugo --cleanDestinationDir --ignoreCache
 or
 hugo
 
+## Build drafts:
+hugo --buildDrafts --buildFuture
+
 
 /*--------------------------*/
 /* CYBERDUCK
@@ -35,4 +38,66 @@ pw is just MF
     {{- partial "listItem.html" . -}}
 {{ end }}
 </ul>
+{{ end }}
+
+/*--------------------------*/
+/* OLD LIST
+/*--------------------------*/
+
+{{ define "main" }}
+  <main class="max-w-3xl mx-auto px-4 py-8">
+
+    <header class="mb-8">
+      <h1 class="text-3xl font-bold mb-2">{{ .Title }}</h1>
+      {{ with .Content }}
+        <div class="prose mb-6">
+          {{ . }}
+        </div>
+      {{ end }}
+    </header>
+
+    {{/* If this section has subsections, show them first */}}
+    {{ if .Sections }}
+      <section class="mb-10">
+        <h2 class="text-2xl font-semibold mb-4">Subsections</h2>
+        <ul class="space-y-2">
+          {{ range .Sections }}
+            <li>
+              <a class="text-blue-600 hover:underline" href="{{ .RelPermalink }}">
+                {{ .Title }}
+              </a>
+              {{ with .Description }}
+                <p class="text-sm text-gray-600">{{ . }}</p>
+              {{ end }}
+            </li>
+          {{ end }}
+        </ul>
+      </section>
+    {{ end }}
+
+    {{/* Then show regular pages within this section */}}
+    {{ if .Pages }}
+      <section>
+        <h2 class="text-2xl font-semibold mb-4">Pages</h2>
+        <ul class="space-y-2">
+          {{ range .Pages.ByDate.Reverse }}
+            <li>
+              <a class="text-blue-600 hover:underline" href="{{ .RelPermalink }}">
+                {{ .Title }}
+              </a>
+              {{ with .Date }}
+                <span class="text-xs text-gray-500 ml-2">{{ .Format "Jan 2, 2006" }}</span>
+              {{ end }}
+              {{ with .Summary }}
+                <p class="text-sm text-gray-700">{{ . }}</p>
+              {{ end }}
+            </li>
+          {{ end }}
+        </ul>
+      </section>
+    {{ else }}
+      <p>No pages found in this section.</p>
+    {{ end }}
+
+  </main>
 {{ end }}

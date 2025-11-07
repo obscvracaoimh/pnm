@@ -1,5 +1,9 @@
-+++
-date = '2025-10-24T15:30:54+02:00'
-draft = true
-title = 'Test2'
-+++
+---
+title: "test2"
+date: 2025-10-26
+draft: false
+description: "A short summary of this post."
+tags: ["example", "first"]
+categories: ["posts"]
+---
+This is the body of your first post.

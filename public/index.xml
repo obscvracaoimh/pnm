@@ -6,13 +6,90 @@
     <description>Recent content on PLANS NEVER MAPPED</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 22 Oct 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 26 Oct 2025 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://caoimh.com/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>About</title>
       <link>https://caoimh.com/pages/about/</link>
-      <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
       <guid>https://caoimh.com/pages/about/</guid>
+      <description>&lt;p&gt;This is the body of your first post.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>About obscvra</title>
+      <link>https://caoimh.com/docs/obscvra/aboutobscvra/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/docs/obscvra/aboutobscvra/</guid>
+      <description>&lt;h4 id=&#34;process-for-multi-state-drawing&#34;&gt;Process for multi-state drawing.&lt;/h4&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Pen and ink on paper&lt;/li&gt;&#xA;&lt;li&gt;Scan image&lt;/li&gt;&#xA;&lt;li&gt;Import to P5.js to add structure&lt;/li&gt;&#xA;&lt;li&gt;Save as vector/png&lt;/li&gt;&#xA;&lt;li&gt;Print onto acetate&lt;/li&gt;&#xA;&lt;li&gt;Create silk screen mask&lt;/li&gt;&#xA;&lt;li&gt;Print onto paper&lt;/li&gt;&#xA;&lt;li&gt;Repeat&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+    </item>
+    <item>
+      <title>About PNM</title>
+      <link>https://caoimh.com/docs/plansnevermapped/aboutpnm/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/docs/plansnevermapped/aboutpnm/</guid>
+      <description>&lt;p&gt;This is about pnm&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hellow</title>
+      <link>https://caoimh.com/pages/hello/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/pages/hello/</guid>
+      <description>&lt;p&gt;This is the body of your first post.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>p5</title>
+      <link>https://caoimh.com/pages/p5/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/pages/p5/</guid>
+      <description>&lt;p&gt;This is the body of your first post.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Hugo learnings&lt;/li&gt;&#xA;&lt;li&gt;In terminal -&amp;gt; create the .md file (hugo new &amp;hellip;)&lt;/li&gt;&#xA;&lt;li&gt;Run &lt;em&gt;hugo server &amp;ndash;DF &amp;ndash;noHTTPCache&lt;/em&gt; to view in localhost&lt;/li&gt;&#xA;&lt;li&gt;Run &lt;em&gt;hugo -DF&lt;/em&gt; to publish with the correct BaseURL&lt;/li&gt;&#xA;&lt;li&gt;Cyberduck that shit&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;In themes &amp;gt; static I will place the fonts for this theme (BERKELEY)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>test1</title>
+      <link>https://caoimh.com/pages/test/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/pages/test/</guid>
+      <description>&lt;p&gt;This is the body of your first post.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>test2</title>
+      <link>https://caoimh.com/pages/test2/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/pages/test2/</guid>
+      <description>&lt;p&gt;This is the body of your first post.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>test3</title>
+      <link>https://caoimh.com/pages/test3/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://caoimh.com/pages/test3/</guid>
+      <description>&lt;p&gt;This is the body of your first post.&lt;/p&gt;&#xA;&lt;p&gt;Hello&lt;/p&gt;&#xA;&lt;p&gt;This is your master&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Test4</title>
+      <link>https://caoimh.com/pages/test4/</link>
+      <pubDate>Fri, 24 Oct 2025 15:31:44 +0200</pubDate>
+      <guid>https://caoimh.com/pages/test4/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>About</title>
+      <link>https://caoimh.com/posts/first/</link>
+      <pubDate>Tue, 14 Oct 2025 10:22:25 +0200</pubDate>
+      <guid>https://caoimh.com/posts/first/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>About</title>
+      <link>https://caoimh.com/posts/second/</link>
+      <pubDate>Tue, 14 Oct 2025 10:22:25 +0200</pubDate>
+      <guid>https://caoimh.com/posts/second/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>About</title>
+      <link>https://caoimh.com/posts/third/</link>
+      <pubDate>Tue, 14 Oct 2025 10:22:25 +0200</pubDate>
+      <guid>https://caoimh.com/posts/third/</guid>
       <description></description>
     </item>
   </channel>

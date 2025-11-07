@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <title>Markdown Preview with Marked.js</title>
+    <style>
+        body { font-family: sans-serif; display: flex; gap: 20px; padding: 20px; }
+        #markdown-input, #markdown-preview {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        #markdown-input { height: 80vh; font-family: monospace; }
+        #markdown-preview { overflow-y: auto; }
+    </style>
+</head>
+<body>
+    <textarea id="markdown-input"># Hello Markdown!
+
+This is a **live** preview using Marked.js.
+
+- Type some text
+- See the result instantly</textarea>
+
+    <div id="markdown-preview"></div>
+
+    <!-- Include the Marked.js library -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/lib/marked.umd.js"></script>
+    
+    <script>
+        // Get references to the input and preview elements
+        const input = document.getElementById("markdown-input");
+        const preview = document.getElementById("markdown-preview");
+
+        // Function to update the preview
+        function updatePreview() {
+            const markdown = input.value;
+            const html = marked.parse(markdown);
+            preview.innerHTML = html;
+        }
+
+        // Listen for input events on the textarea
+        input.addEventListener("input", updatePreview);
+
+        // Run the function once to show the initial content
+        updatePreview();
+    </script>
+</body>
+</html>

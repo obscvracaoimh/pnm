@@ -1,6 +1,6 @@
 ---
 date : "2025-10-14T10:22:25+02:00"
-draft : true
+draft : false
 title : "About"
 ---
 
@@ -10,3 +10,4 @@ title : "About"
 
 This is my first post
 *this @
+
